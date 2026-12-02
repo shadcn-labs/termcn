@@ -26,6 +26,7 @@
     "fumadocs-core": "^16.7.10",
     "fumadocs-mdx": "^14.2.11",
     "glob": "13.0.6",
+    "goeist": "^0.1.0",
     "ink": "6.8.0",
     "ink-web": "0.2.0",
     "jiti": "^2.6.1",
