@@ -11,6 +11,7 @@ const eventSchema = z.object({
     "open_command_menu",
     "click_registry_add_button",
     "copy_registry_command",
+    "subscribe_weekly",
   ]),
   properties: z
     .record(

@@ -23,4 +23,5 @@ export const ROUTES = {
   REGISTRY_INDEX: "/r/registry.json",
   RSS: "/rss.xml",
   SPONSOR: "/sponsor",
+  SUBSCRIBE: "/api/subscribe",
 } as const;
